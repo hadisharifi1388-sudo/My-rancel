@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ایرانسل من</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button onclick="show('منوی اصلی')">☰</button>
+  <strong>ایرانسل من</strong>
+  <button onclick="show('حساب کاربری')">👤</button>
+</header>
+
+<section class="balance">
+  موجودی شارژ: <b>۱۳ ریال</b>
+  <button onclick="show('خرید شارژ')">＋</button>
+</section>
+
+<section class="card">
+  <h3>🌐 اینترنت (۲ بسته)</h3>
+  <strong class="gig">۲.۵ گیگ</strong>
+  <p>مانده از ۱۲ گیگ</p>
+  <div class="progress"><div></div></div>
+  <button onclick="show('جزئیات اینترنت')">جزئیات ❮</button>
+</section>
+
+<div class="small">
+<button onclick="show('مکالمه')">📞<br>مکالمه<br>۲۰ دقیقه</button>
+<button onclick="show('پیامک')">✉️<br>پیامک<br>۵ عدد</button>
+</div>
+
+<h3>سرویس‌های محبوب</h3>
+<div class="services">
+<button onclick="show('پیشنهادها')">🎁<br>پیشنهادها</button>
+<button onclick="show('پرداخت قبض')">🧾<br>پرداخت قبض</button>
+<button onclick="show('خرید بسته')">📦<br>خرید بسته</button>
+<button onclick="show('خرید شارژ')">⚡<br>خرید شارژ</button>
+<button onclick="show('بازی مکعب')">🎮<br>بازی مکعب</button>
+<button onclick="show('آهنگ پیشواز')">🎵<br>آهنگ پیشواز</button>
+</div>
+
+<nav>
+<button onclick="show('جیب جت')">▣<br>جیب جت</button>
+<button onclick="show('حساب')">♙<br>حساب</button>
+<button onclick="show('خدمات')">▦<br>خدمات</button>
+<button onclick="show('خانه')">⌂<br>خانه</button>
+</nav>
+
+<div id="modal" class="modal">
+<div class="modal-box">
+<button onclick="closeModal()">✕</button>
+<h2 id="modal-title"></h2>
+<p id="modal-text"></p>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
